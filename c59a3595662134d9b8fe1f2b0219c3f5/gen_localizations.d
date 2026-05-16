@@ -1,0 +1,1 @@
+ C:\\Users\\commi\\Desktop\\flutter\\flutter8\\lib\\common\\l10n\\app_localizations_ru.dart C:\\Users\\commi\\Desktop\\flutter\\flutter8\\lib\\common\\l10n\\app_localizations.dart:  C:\\Users\\commi\\Desktop\\flutter\\flutter8\\l10n.yaml C:\\Users\\commi\\Desktop\\flutter\\flutter8\\lib\\common\\l10n\\intl_ru.arb
